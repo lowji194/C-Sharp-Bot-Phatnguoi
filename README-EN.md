@@ -1,23 +1,35 @@
-[![🇻🇳 Tiếng Việt](https://img.shields.io/badge/Language-Ti%E1%BA%BFng%20Vi%E1%BB%87t-1e293b?style=flat-square)](README.md)
+# Vietnam Traffic Violation Lookup Bot (.NET)
 
-# C-Sharp-Bot-Phatnguoi
+A packaged .NET 6 Telegram bot for Vietnamese vehicle violation lookups. Its intended workflow follows the companion [Python project](https://github.com/lowji194/Bot-telegram-Tracuuphatnguoi).
 
-A C# (`.NET 6.0`) Telegram bot for checking Vietnamese traffic violations (*phạt nguội*), matching the workflow of [Bot-telegram-Tracuuphatnguoi](https://github.com/lowji194/Bot-telegram-Tracuuphatnguoi).
+[Tiếng Việt](README.md) · [MIT License](LICENSE)
 
-## Prerequisites
+## Distribution
 
-- [.NET 6.0 SDK / Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
+This repository contains compiled binaries, runtime files and configuration directories rather than a complete C# source project.
 
-## Configuration (`config/`)
+| Component | Purpose |
+| --- | --- |
+| Bot_Phatnguoi.exe | Windows application |
+| Bot_Phatnguoi.dll | Compiled application assembly |
+| Bot_Phatnguoi.runtimeconfig.json | Runtime configuration |
+| config/ | Local application settings |
+| data/ | Local application data |
 
-- `config/api_bot.txt`: Telegram bot token
-- `config/lienhe.txt`: Contact message displayed by the bot
-- `config/apicaptcha.txt`: Captcha solver API keys (`ocr.space` or `Autocaptcha`, one key per line)
+## Evaluation
 
-## Running
+Use an isolated Windows test environment with the required .NET runtime. Review the binaries and configuration before execution. Supply only credentials for your own Telegram bot, keep them private, and never expose personal vehicle records.
 
-Execute `Bot_Phatnguoi.exe` after placing your configuration files in `config/`.
+.NET 6 is out of support; current compatibility and maintenance of the packaged binaries have not been independently verified.
+
+## Limitations
+
+The project depends on an external traffic data service and may be affected by changes, access restrictions or incomplete results. Consult official Vietnamese traffic authority services to verify findings. Respect access controls and verification requirements.
+
+## Support
+
+Include the Windows version, .NET runtime, application version if available, and sanitized error logs when opening an issue. The full C# source is not distributed in this repository.
 
 ## License
 
-Released under the [MIT License](LICENSE).
+[MIT](LICENSE). Independent project, not an official government application.
