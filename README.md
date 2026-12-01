@@ -50,10 +50,9 @@
 Nếu dự án này hữu ích với bạn, hãy mời mình một ly cà phê để ủng hộ việc duy trì và phát triển dự án. Cảm ơn bạn!
 
 <p align="center">
-  <a href="https://theloi.io.vn/pay/"><img src="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-card.svg" width="100%" alt="Support TheLoi — PayPal, VietinBank, USDT (BEP20)"></a>
+  <img src="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-panel.png" width="100%" alt="Ủng hộ TheLoi — PayPal, VietinBank, USDT (BEP20) và Mã QR">
 </p>
 
 - **PayPal:** `theloi194@gmail.com`
 - **VietinBank:** `0963159294` — Nguyễn Thế Lợi
 - **USDT (BEP20):** `0x51b43240b2f863a4c3697c710819814c8b39b158`
-- **Donate Page & QR:** [theloi.io.vn/pay](https://theloi.io.vn/pay/)
